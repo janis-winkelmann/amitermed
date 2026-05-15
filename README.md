@@ -1,4 +1,5 @@
 # Am I Termed
+<img width="3072" height="1920" alt="amitermed" src="https://github.com/user-attachments/assets/4389172e-5b22-4b28-92b8-0d9c40d4831b" />
 
 ## What is this?
 
