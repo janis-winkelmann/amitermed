@@ -1,0 +1,10 @@
+[Unit]
+Description=Gunicorn instance for myflaskapp
+After=network.target
+
+[Service]
+LogLevelMax=6
+ExecStart=/etc/api -w 4 -b 0.0.0.0:8000 main:app
+
+[Install]
+WantedBy=default.target

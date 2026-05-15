@@ -1,0 +1,10 @@
+export { default as Sparkles } from "./Sparkles";
+export { default as Sparkles2 } from "./Sparkles2";
+export { default as Logo } from "./Logo";
+export { default as LogoIcon } from "./LogoIcon";
+export { default as Discord } from "./Discord";
+export { default as Telegram } from "./Telegram";
+export { default as DottedBackground } from "./DottedBackground";
+export { default as AppleLogo } from "./AppleLogo";
+export { default as GoogleLogo } from "./GoogleLogo";
+export { default as GithubLogo } from "./GithubLogo";

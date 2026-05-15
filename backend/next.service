@@ -1,0 +1,11 @@
+[Unit]
+Description=Next app
+After=network.target
+
+[Service]
+LogLevelMax=6
+WorkingDirectory=/etc/next
+ExecStart=npm run start
+
+[Install]
+WantedBy=default.target

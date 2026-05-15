@@ -1,0 +1,10 @@
+[Unit]
+Description=Update cache
+After=network.target
+
+[Service]
+LogLevelMax=6
+ExecStart=python3 /etc/api/update_cache.py
+
+[Install]
+WantedBy=default.target
